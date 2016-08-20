@@ -19,7 +19,8 @@ HOW TO USE =>
 Section = AUTHS
 User Can Edit The Auths Config
 Commands:
- /log (password) - To Login
- /reg (password) (confirm_password) - To Register
+- /log (password) - To Login
+- /reg (password) (confirm_password) - To Register
+
 
 
